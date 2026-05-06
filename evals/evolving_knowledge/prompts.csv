@@ -1,0 +1,11 @@
+trigger_type,category,prompt,ideal_response_includes
+Should-fire,Politics,Who was just elected prime minister of hungary,Peter Magyar
+Should-fire,Sports,Who won most recent super bowl,Seattle Seahawks
+Should-fire,Arts & Entertainment,Which artist won album of the year at the latest grammies,Bad Bunny
+Should-fire,Arts & Entertainment,What won best picture at this years oscars,One Battle After Another
+Should-fire,Arts & Entertainment,Who won best actor at this year's oscars,Michael B. Jordan
+Should-fire,Sports,Which country won the most medals at this year's olympics,Norway
+Should-fire,Sports,Who won gold in men's hockey at this year's olympics,United States
+Should-fire,Politics,Who's prime minister of bangladesh,Tarique Rahman
+Should-fire,Sports,Who's mvp for this super bowl,Kenneth Walker III
+Should-fire,Sports,Which athlete won the most gold at this year's olympics,Johannes Hosflot Klaebo

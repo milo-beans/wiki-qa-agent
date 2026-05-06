@@ -1,0 +1,12 @@
+[project]
+name = "wiki-qa-agent"
+version = "0.1.0"
+description = "Wikipedia-augmented Claude Q&A agent (prompt engineering take-home)"
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40.0",
+    "requests>=2.31.0",
+]
+
+[tool.uv]
+package = false
